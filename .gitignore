@@ -1,0 +1,20 @@
+# --- Python / venv ---
+diabete/                
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# --- Django ---
+db.sqlite3
+/media/
+staticfiles/
+.env
+*.log
+
+# --- VSCode ---
+.vscode/
+
+# --- macOS ---
+.DS_Store
